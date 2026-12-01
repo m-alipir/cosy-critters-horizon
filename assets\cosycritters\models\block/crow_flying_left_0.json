@@ -1,0 +1,6 @@
+{
+  "parent": "cosycritters:block/crow_billboard",
+  "textures": {
+    "sprite": "cosycritters:block/crow_flying_left_0"
+  }
+}

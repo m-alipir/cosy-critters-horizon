@@ -1,0 +1,11 @@
+[package]
+name = "cosy-critters-horizon"
+version = "0.3.3"
+edition = "2024"
+publish = false
+
+[package.metadata.horizon]
+sdk = "2b77287de099c9316278ba7ac4d83590fdb7ef30"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

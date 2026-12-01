@@ -1,0 +1,13 @@
+id = "cosycritters"
+name = "Cosy Critters & Creepy Crawlies"
+version = "0.3.3"
+description = "A client-side Horizon port of PigCart's atmospheric birds, moths, spiders and Hat Man."
+authors = ["PigCart", "Horizon port contributors"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "bfa9c66dac4a699765b9a2a65915a8bc3eae544080a7ffd7772cb21246ef16229f082bc31e6eae5e79d1c25451356e0b054be60a7aff3168eadb072e0bb7c132"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
